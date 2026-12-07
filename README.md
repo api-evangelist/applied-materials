@@ -72,38 +72,9 @@ Applied Materials, Inc. (NASDAQ: AMAT) is the global leader in materials enginee
 
 Everything profiled for Applied Materials is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/applied-materials/](https://apis.io/providers/applied-materials/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
-
-- [Applied Materials Equipment API](https://apis.io/apis/applied-materials/applied-materials-equipment-api/) — Semiconductor manufacturing equipment management
-- [Applied Materials Maintenance API](https://apis.io/apis/applied-materials/applied-materials-maintenance-api/) — Equipment maintenance scheduling and records
-
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### Agentic access (1)
-
-Which operations an agent can call, which act, and which need a human in the loop.
-
-- [Applied Materials Agentic Access](https://apis.io/agentic-access/applied-materials/applied-materials-agentic-access/)
-
-#### JSON Schema (1)
-
-The data models the API reads and writes.
-
-- [Equipment](https://apis.io/schemas/applied-materials/equipment/)
-
-#### JSON Structure (1)
-
-Data models expressed in JSON Structure.
-
-- [Equipment Structure](https://apis.io/json-structure/applied-materials/equipment-structure/)
-
-#### JSON-LD (1)
-
-Linked-data contexts for the provider's vocabulary.
-
-- [Applied Materials Context](https://apis.io/jsonld/applied-materials/applied-materials-context/)
 
 #### Vocabulary (1)
 
@@ -111,50 +82,11 @@ The provider's domain terms, defined.
 
 - [Applied Materials Vocabulary](https://apis.io/vocabularies/applied-materials/applied-materials-vocabulary/)
 
-#### Examples (1)
-
-Example requests and responses.
-
-- [Equipment Example](https://apis.io/examples/applied-materials/equipment-example/)
-
-#### Collections (2)
-
-Postman and Open Collection request collections.
-
-- [Applied Materials Management Equipment API](https://apis.io/collections/applied-materials/open-applied-materials-equipment-api/)
-- [Applied Materials Management Equipment Maintenance API](https://apis.io/collections/applied-materials/open-applied-materials-maintenance-api/)
-
-#### Governance rules (2)
-
-Spectral rulesets for the provider's contracts.
-
-- [Applied Materials — jsonschema rules](https://apis.io/rules/applied-materials/applied-materials-jsonschema-spectral-rules/)
-- [Applied Materials API Rules](https://apis.io/rules/applied-materials/applied-materials-spectral-rules/)
-
-#### Security (2)
+#### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Applied Materials Authentication](https://apis.io/security/applied-materials/applied-materials-authentication/)
 - [Applied Materials Domain Security](https://apis.io/security/applied-materials/applied-materials-domain-security/)
-
-#### Plans and pricing (1)
-
-Published plans, tiers and prices.
-
-- [Applied Materials Plans Pricing](https://apis.io/plans/applied-materials/applied-materials-plans-pricing/)
-
-#### Rate limits (1)
-
-Published request limits.
-
-- [Applied Materials Rate Limits](https://apis.io/rate-limits/applied-materials/applied-materials-rate-limits/)
-
-#### FinOps (1)
-
-What the API costs to run, by operation.
-
-- [Applied Materials Finops](https://apis.io/finops/applied-materials/applied-materials-finops/)
 
 ## Where to find this API
 
